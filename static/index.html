@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>译方块 BLOCKL10N · Minecraft 模组/地图/资源包翻译工作台</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/vendor/codemirror/codemirror.min.css">
+<link rel="stylesheet" href="/static/css/app.css">
+<link rel="stylesheet" href="/static/css/studio.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.2 12 4l9 7.2V21H3z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9.5 21v-6h5v6" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-wand" viewBox="0 0 24 24"><path d="m4 20 11-11" stroke="currentColor" stroke-width="1.8"/><path d="m14 4 1 3 3 1-3 1-1 3-1-3-3-1 3-1z" fill="currentColor"/><path d="m19 14 .7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="currentColor"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 7h7M9 10.5h5" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m0 0L7 9m5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 16v3.5h16V16" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12m0 0 5-5m-5 5-5-5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 16v3.5h16V16" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" fill="currentColor"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 6h16M9 6V4h6v2M6 6l1 14h10l1-14M10 10v6M14 10v6" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M14 3v4h4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h7l2 2.5h9V20H3z" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.6" fill="currentColor"/><path d="m4 18 5-5 4 4 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M4 4h13l3 3v13H4z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 4v6h8V4M8 20v-6h8v6" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="1.9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 22 21H2z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 9v6M12 18v.5" stroke="currentColor" stroke-width="1.9"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" stroke="currentColor" stroke-width="1.9"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13 5l-2 14" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2 21 7v10l-9 5-9-5V7z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 7l9 5 9-5M12 12v10" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 16.5v.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 20c.8-3.5 3.8-5.6 7.5-5.6s6.7 2.1 7.5 5.6" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24"><path d="M15 3.5 20.5 9 10 19.5 4.5 20.5 5.5 15z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13 5.5 5.5 5.5" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-eraser" viewBox="0 0 24 24"><path d="M4 16 14 6l5 5-10 10H6z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10 10 5 5" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-picker" viewBox="0 0 24 24"><path d="M18.5 4.5a2.4 2.4 0 0 0-3.4 0l-1.8 1.8-1.6-1.6-2 2 1.6 1.6L4 15.6V20h4.4l7.3-7.3 1.6 1.6 2-2-1.6-1.6 1.8-1.8a2.4 2.4 0 0 0 0-3.4z" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-fill" viewBox="0 0 24 24"><path d="M5.5 11 12 4.5l6.5 6.5-6.5 6.5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 4.5v13" stroke="currentColor" stroke-width="1.5"/><path d="M19.5 15c1.1 1.4 1.8 2.4 1.8 3.2a1.8 1.8 0 0 1-3.6 0c0-.8.7-1.8 1.8-3.2z" fill="currentColor"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M11 6 6 11l5 5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 11h8a5 5 0 0 1 0 10h-2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 24 24"><path d="m13 6 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M18 11h-8a5 5 0 0 0 0 10h2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  </defs>
+</svg>
+
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="#/home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 7v10l-9 5-9-5V7z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 7l9 5 9-5M12 12v10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m8.4 9.6 3.6-2 3.6 2-3.6 2z" fill="currentColor" opacity=".5"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>译方块</strong>
+        <small>BLOCKL10N</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#/home" data-route="home"><span class="nav-no">01</span><svg class="icon"><use href="#i-home"></use></svg><span>工作台</span></a>
+      <a href="#/studio" data-route="studio"><span class="nav-no">02</span><svg class="icon"><use href="#i-wand"></use></svg><span>创作工坊</span></a>
+      <a href="#/skin" data-route="skin"><span class="nav-no">03</span><svg class="icon"><use href="#i-user"></use></svg><span>皮肤工坊</span></a>
+      <a href="#/glossary" data-route="glossary"><span class="nav-no">04</span><svg class="icon"><use href="#i-book"></use></svg><span>术语表</span></a>
+      <a href="#/settings" data-route="settings"><span class="nav-no">05</span><svg class="icon"><use href="#i-gear"></use></svg><span>设置</span></a>
+    </nav>
+
+    <div class="sidebar-note">
+      <div class="side-chip"><i class="dot" id="api-dot"></i><span id="api-label">API 未配置</span></div>
+      <p>所有文件与密钥只保存在本机，不上传任何服务器。</p>
+      <span class="ver">v1.5.0 · LOCAL</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumbs" id="crumbs"><span>WORKBENCH</span><em>/</em><span>译方块</span></div>
+      <div class="top-actions">
+        <span class="local-tag"><i class="dot"></i>本地运行</span>
+        <button class="icon-btn" id="btn-help" title="使用说明"><svg class="icon"><use href="#i-help"></use></svg></button>
+        <a class="icon-btn" href="#/settings" title="设置"><svg class="icon"><use href="#i-gear"></use></svg></a>
+      </div>
+    </header>
+    <div class="view" id="view"></div>
+  </main>
+</div>
+
+<div class="toasts" id="toasts"></div>
+<div class="modal-root" id="modal-root"></div>
+<input type="file" id="file-picker" hidden>
+<script src="/static/vendor/codemirror/codemirror.min.js"></script>
+<script src="/static/vendor/codemirror/mode/xml.min.js"></script>
+<script src="/static/vendor/codemirror/mode/javascript.min.js"></script>
+<script src="/static/vendor/codemirror/mode/yaml.min.js"></script>
+<script src="/static/vendor/codemirror/mode/clike.min.js"></script>
+<script src="/static/vendor/codemirror/addon/active-line.min.js"></script>
+<script src="/static/js/api.js"></script>
+<script src="/static/js/app.js"></script>
+<script src="/static/js/studio.js"></script>
+<script src="/static/js/skin3d.js"></script>
+<script src="/static/js/skin.js"></script>
+<script src="/static/js/settings.js"></script>
+<script>App.boot();</script>
+</body>
+</html>

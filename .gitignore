@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+
+# 本地数据（设置、术语表、任务、工程、皮肤、备份——含 API 密钥，切勿提交）
+data/*
+!data/jobs/
+!data/skins/
+!data/projects/
+data/jobs/*
+data/skins/*
+data/projects/*
+!data/jobs/.gitkeep
+!data/skins/.gitkeep
+!data/projects/.gitkeep
+
+# 构建产物
+build/
+dist/
+*.spec
+*.zip
+!samples/*.zip
